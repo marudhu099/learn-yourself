@@ -1,0 +1,4 @@
+node_modules/
+.learner-profile.json
+.DS_Store
+*.log

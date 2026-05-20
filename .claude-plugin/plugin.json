@@ -1,0 +1,20 @@
+{
+  "name": "learn-yourself",
+  "version": "0.1.0",
+  "description": "Turns the things you struggled to learn into guided, hands-on lessons. A patient learning companion for the genuinely curious.",
+  "author": {
+    "name": "Marudhupandiyan Shanmugavel",
+    "email": "marudhupandiyanshanmugavel@gmail.com"
+  },
+  "homepage": "https://github.com/codevantage/learn-yourself",
+  "repository": "https://github.com/codevantage/learn-yourself",
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "education",
+    "tutor",
+    "beginners",
+    "self-study",
+    "skills"
+  ]
+}
